@@ -1,0 +1,17 @@
+{
+  "name": "CursorCloud CV Demo",
+  "install": "bash scripts/install.sh",
+  "terminals": [
+    {
+      "name": "api",
+      "command": "bash scripts/serve.sh",
+      "description": "CursorCloud CV demo server (FastAPI + UI) on http://localhost:8000"
+    }
+  ],
+  "ports": [
+    {
+      "name": "web",
+      "port": 8000
+    }
+  ]
+}

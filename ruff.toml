@@ -1,0 +1,10 @@
+line-length = 100
+target-version = "py312"
+
+[lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[lint.per-file-ignores]
+# FastAPI uses callables (Form(...), File(...)) in argument defaults by design.
+"src/cursorcloud/server.py" = ["B008"]
+"tests/**" = ["B008"]
